@@ -1,0 +1,35 @@
+/* Krira Tech website assistant — isolated styles */
+#kt-chat-launcher,#kt-chat-panel,#kt-chat-panel *{box-sizing:border-box}
+#kt-chat-launcher{position:fixed;right:24px;bottom:24px;z-index:9998;width:62px;height:62px;border:1px solid rgba(255,255,255,.24);border-radius:20px;background:linear-gradient(135deg,#61d5df,#7666e8);color:#fff;box-shadow:0 12px 36px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.35);display:grid;place-items:center;cursor:pointer;transition:transform .2s,box-shadow .2s}
+#kt-chat-launcher:hover{transform:translateY(-3px);box-shadow:0 16px 42px rgba(0,0,0,.44)}
+#kt-chat-launcher i{font-size:25px}
+#kt-chat-panel{position:fixed;right:24px;bottom:98px;z-index:9999;width:min(390px,calc(100vw - 28px));height:min(590px,calc(100vh - 130px));display:none;flex-direction:column;overflow:hidden;border:1px solid rgba(255,255,255,.17);border-radius:22px;background:#14171d;color:#f5f6f7;box-shadow:0 24px 80px rgba(0,0,0,.55);font-family:Inter,Arial,sans-serif}
+#kt-chat-panel.kt-open{display:flex}
+.kt-chat-head{display:flex;align-items:center;gap:11px;padding:15px 16px;background:linear-gradient(115deg,rgba(89,198,216,.19),rgba(127,101,226,.2));border-bottom:1px solid rgba(255,255,255,.1)}
+.kt-chat-logo{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#62d5df,#7965e9);font-weight:800;color:white;flex-shrink:0}
+.kt-chat-headcopy{min-width:0;flex:1}.kt-chat-headcopy strong{display:block;font-size:14px;letter-spacing:.01em}.kt-chat-headcopy span{display:block;margin-top:3px;color:#aeb7c4;font-size:11px}
+.kt-chat-close{width:32px;height:32px;border:0;border-radius:9px;background:rgba(255,255,255,.08);color:#e8edf4;cursor:pointer;font-size:18px}
+.kt-chat-messages{flex:1;overflow-y:auto;padding:15px 13px 10px;display:flex;flex-direction:column;gap:11px;scroll-behavior:smooth}
+.kt-chat-msg{max-width:88%;padding:11px 12px;border-radius:14px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.kt-chat-msg.bot{align-self:flex-start;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.08);color:#e9edf2;border-top-left-radius:5px}
+.kt-chat-msg.user{align-self:flex-end;background:linear-gradient(120deg,#367fbc,#6558bd);color:#fff;border-top-right-radius:5px}
+.kt-chat-msg a{color:#81dce8;text-decoration:underline;text-underline-offset:2px}
+.kt-chat-quick{display:flex;flex-wrap:wrap;gap:7px;padding:0 13px 10px}
+.kt-chat-quick button{border:1px solid rgba(119,204,219,.3);border-radius:999px;padding:7px 10px;background:rgba(103,212,220,.08);color:#bcecf0;font-size:11px;cursor:pointer}
+.kt-chat-quick button:hover{background:rgba(103,212,220,.17)}
+.kt-chat-form{display:flex;gap:8px;padding:11px;border-top:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.13)}
+.kt-chat-form input{min-width:0;flex:1;height:43px;padding:0 13px;border:1px solid rgba(255,255,255,.14)!important;border-radius:12px!important;background:rgba(255,255,255,.06)!important;color:#fff!important;font-size:13px;outline:none}
+.kt-chat-form input::placeholder{color:#8994a2}
+.kt-chat-form button{width:44px;height:43px;border:0;border-radius:12px;background:linear-gradient(135deg,#61d5df,#7666e8);color:#fff;cursor:pointer}
+.kt-chat-note{padding:0 13px 9px;color:#7f8997;font-size:10px;text-align:center}
+@media(max-width:520px){#kt-chat-launcher{right:16px;bottom:16px;width:56px;height:56px;border-radius:18px}#kt-chat-panel{right:10px;bottom:82px;width:calc(100vw - 20px);height:min(620px,calc(100vh - 105px));border-radius:19px}}
+html[data-theme="day"] #kt-chat-panel{background:#f7f9fa;color:#202b2d;border-color:rgba(35,52,56,.16)}
+html[data-theme="day"] .kt-chat-head{border-bottom-color:rgba(30,45,48,.12)}
+html[data-theme="day"] .kt-chat-headcopy span{color:#5c696c}
+html[data-theme="day"] .kt-chat-close{background:rgba(30,45,48,.08);color:#263638}
+html[data-theme="day"] .kt-chat-msg.bot{background:#e9eff0;border-color:#dce5e6;color:#263638}
+html[data-theme="day"] .kt-chat-msg a{color:#087e89}
+html[data-theme="day"] .kt-chat-quick button{color:#087e89;border-color:rgba(8,126,137,.25);background:rgba(8,126,137,.06)}
+html[data-theme="day"] .kt-chat-form{border-top-color:rgba(30,45,48,.12)}
+html[data-theme="day"] .kt-chat-form input{background:#fff!important;color:#202b2d!important;border-color:rgba(30,45,48,.18)!important}
+html[data-theme="day"] .kt-chat-note{color:#687577}
